@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity Projects\\Happy Holy Tree - Exam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|d:\\unity projects\\happy holy tree - exam\\assets\\scripts\\firstpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\firstpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|D:\\Unity Projects\\Happy Holy Tree - Exam\\assets\\scripts\\fademanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\fademanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|D:\\Unity Projects\\Happy Holy Tree - Exam\\assets\\sequentialtextfade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|solutionrelative:assets\\sequentialtextfade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|D:\\Unity Projects\\Happy Holy Tree - Exam\\assets\\introscenefade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|solutionrelative:assets\\introscenefade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\SequentialFade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SequentialFade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|D:\\Unity Projects\\Happy Holy Tree - Exam\\assets\\mainmenuscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|solutionrelative:assets\\mainmenuscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|D:\\Unity Projects\\Happy Holy Tree - Exam\\assets\\shaders\\vhsshader.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|solutionrelative:assets\\shaders\\vhsshader.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|D:\\Unity Projects\\Happy Holy Tree - Exam\\assets\\vhsposteffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|solutionrelative:assets\\vhsposteffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|D:\\Unity Projects\\Happy Holy Tree - Exam\\assets\\flickeringlightscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB0DC1A2-2DE7-43C4-9DB7-C86941D6C4F6}|Assembly-CSharp.csproj|solutionrelative:assets\\flickeringlightscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FadeManager.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\Scripts\\FadeManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FadeManager.cs",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\Scripts\\FadeManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FadeManager.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAIBJwAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:31:38.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IntroSceneFade.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\IntroSceneFade.cs",
+              "RelativeDocumentMoniker": "Assets\\IntroSceneFade.cs",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\IntroSceneFade.cs",
+              "RelativeToolTip": "Assets\\IntroSceneFade.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA6wC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:29:36.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SequentialTextFade.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\SequentialTextFade.cs",
+              "RelativeDocumentMoniker": "Assets\\SequentialTextFade.cs",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\SequentialTextFade.cs",
+              "RelativeToolTip": "Assets\\SequentialTextFade.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:25:57.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SequentialFade.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\SequentialFade.cs",
+              "RelativeDocumentMoniker": "Assets\\SequentialFade.cs",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\SequentialFade.cs",
+              "RelativeToolTip": "Assets\\SequentialFade.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T16:21:04.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FirstPersonController.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\Scripts\\FirstPersonController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FirstPersonController.cs",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\Scripts\\FirstPersonController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FirstPersonController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAuwJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T15:06:59.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VHSShader.shader",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\Shaders\\VHSShader.shader",
+              "RelativeDocumentMoniker": "Assets\\Shaders\\VHSShader.shader",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\Shaders\\VHSShader.shader",
+              "RelativeToolTip": "Assets\\Shaders\\VHSShader.shader",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-05-06T21:37:02.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VHSPostEffect.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\VHSPostEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\VHSPostEffect.cs",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\VHSPostEffect.cs",
+              "RelativeToolTip": "Assets\\VHSPostEffect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T21:32:46.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainMenuScript.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\MainMenuScript.cs",
+              "RelativeDocumentMoniker": "Assets\\MainMenuScript.cs",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\MainMenuScript.cs",
+              "RelativeToolTip": "Assets\\MainMenuScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T21:15:07.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FlickeringLightScript.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\FlickeringLightScript.cs",
+              "RelativeDocumentMoniker": "Assets\\FlickeringLightScript.cs",
+              "ToolTip": "D:\\Unity Projects\\Happy Holy Tree - Exam\\Assets\\FlickeringLightScript.cs",
+              "RelativeToolTip": "Assets\\FlickeringLightScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T20:50:03.714Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
